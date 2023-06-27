@@ -19,7 +19,8 @@ server {
 }
 ```
 
-## Apache .htaccess file (put on `public` folder)
+## Apache .htaccess file
+Put on `public` folder
 ```apache
 DirectoryIndex index.php index.html
 
