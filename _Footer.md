@@ -1,0 +1,1 @@
+Copyright &copy; [vDevs](https://vdevs.net) 2023
