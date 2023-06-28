@@ -15,3 +15,7 @@ Welcome to the php-simple-mvc wiki!
 ### 7. [View](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/View)
 
 ### 8. [helpers](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/helpers)
+
+### 9. [Container](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Container)
+
+### 10. [App Configurations](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/App-Configurations)
