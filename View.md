@@ -1,0 +1,34 @@
+## Basic
+Template file is placed in templates folder.
+
+You can show `templates/home/main.php` by render it with Template engine.
+
+```php
+class HomeController extends Controller
+{
+    public function index()
+    {
+        return $this->view->render('home/main');
+    }
+}
+```
+
+## Passing data to template file
+
+```php
+class HomeController extends Controller
+{
+    public function index()
+    {
+        return $this->view->output('home/main', [
+            'hello' => 'Hello world!',
+        ]);
+    }
+}
+```
+
+And then in `home/main.php`
+```php
+<?= $hello ?>
+```
+It will print `Hello world!` to screen.
