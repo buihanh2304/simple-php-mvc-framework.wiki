@@ -32,3 +32,6 @@ And then in `home/main.php`
 <?= $hello ?>
 ```
 It will print `Hello world!` to screen.
+
+# Plates
+This framework use Plates as Template Engine, please read more at https://platesphp.com
