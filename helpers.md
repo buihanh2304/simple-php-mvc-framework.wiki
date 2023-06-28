@@ -1,5 +1,5 @@
 # config(string $path)
-`configs/autoload/system.php`
+Example: `configs/autoload/system.php`
 ```php
 return [
     'system' => [
