@@ -1,3 +1,17 @@
 Welcome to the php-simple-mvc wiki!
 
 ### 1. [Configurations](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Configurations)
+
+### 2. [Route](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Route)
+
+### 3. [Controller](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Controller)
+
+### 4. [Model](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Model)
+
+### 5. [Library](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Library)
+
+### 6. [Loader](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Loader)
+
+### 7. [View](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/View)
+
+### 8. [helpers](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/helpers)
