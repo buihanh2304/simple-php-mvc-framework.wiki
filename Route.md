@@ -1,4 +1,4 @@
-### Basic
+## Basic
 Manage routes on `configs/autoload/routes.php`
 
 ```php
@@ -63,3 +63,15 @@ return [
     ]
 ];
 ```
+## Request method
+The third parameter in route config is allowed request method.
+As example bellow, only GET and POST method is allowed.
+```php
+return [
+    'routes' => [
+        ['/', 'Home@index', 'GET|POST'],
+    ]
+];
+```
+
+All allowed request methods are POST, GET, DELETE, PUT, HEAD.
