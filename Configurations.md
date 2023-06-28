@@ -1,4 +1,8 @@
-## Nginx conf file
+### App config
+Config Database, URL, etc... in `configs/init.php`
+
+### Nginx conf file
+
 ```nginx
 server {
 
