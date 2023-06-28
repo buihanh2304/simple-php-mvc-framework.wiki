@@ -27,5 +27,5 @@ Get src of captcha image;
 # redirect($uri = '/')
 Redirect to new uri
 ```php
-redirect($uri = '/'); // redirect to home page
+redirect('/'); // redirect to home page
 ```
