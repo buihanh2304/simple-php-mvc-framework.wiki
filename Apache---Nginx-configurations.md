@@ -12,32 +12,13 @@ server {
         try_files $uri $uri/ /index.php$is_args$args;
     }
 
-    location ~ (.+)\.(\d+)\.(css|js)$ {
-        try_files $uri $1.$3;
+    location ~* (.+)\.(?:\d+)\.(js|css|png|jpg|jpeg|gif)$ {
+        try_files $uri $1.$2;
+    }
+
+    location ~ /\.ht {
+        deny all;
     }
 
 }
-```
-
-## Apache .htaccess file
-Put on `public` folder
-```apache
-DirectoryIndex index.php index.html
-
-AddDefaultCharset UTF-8
-
-# URL-rewriting
-<IfModule mod_rewrite.c>
-    RewriteEngine On
-
-    # Template asset function
-    RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteRule ^(.+)\.(\d+)\.(js|css)$ $1.$3 [L]
-
-    # Router
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteRule .* index.php [QSA,L]
-</IfModule>
 ```
