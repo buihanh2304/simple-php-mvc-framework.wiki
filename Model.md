@@ -1,8 +1,9 @@
 ### Create model file
 
-Model file is stored in `app/models` folder
+Model files is stored in `app/models` folder.
+Name of model class is name of model file, affix 'Model'
 
-Example:
+Example: `app/models/User.php`
 ```php
 class UserModel extends Model
 {
@@ -11,6 +12,10 @@ class UserModel extends Model
         $this->db->prepare('...');
     }
 }
+```
+Then you can load Model to Controller with Loader
+```php
+$this->load->model('User');
 ```
 
 `$this->db` is a PDO instance, so you can use all PDO method here.
