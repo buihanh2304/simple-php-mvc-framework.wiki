@@ -1,4 +1,4 @@
-## Basic
+### Basic
 Manage routes on `configs/autoload/routes.php`
 
 ```php
