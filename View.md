@@ -20,7 +20,7 @@ class HomeController extends Controller
 {
     public function index()
     {
-        return $this->view->output('home/main', [
+        return $this->view->render('home/main', [
             'hello' => 'Hello world!',
         ]);
     }
