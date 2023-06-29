@@ -1,7 +1,8 @@
 ### Create controller file
 
-Controller files is stored in `app/controllers` folder.
-Name of controller class is name of controller file, affix `Controller`
+Controller files is placed in `app/controllers` folder.
+
+Name of controller class is name of controller file, affix `Controller`.
 
 Example:
 ```php
