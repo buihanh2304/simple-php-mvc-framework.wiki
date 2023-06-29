@@ -40,11 +40,15 @@ $configs = [
 ];
 ```
 
-You can get config from Config class by two ways:
+You can get config from Config class by three ways:
 ```php
 config('system.app.name');
 
 // or
 
-Container::get(Config::class)->system('app.name');
+config()->get('system.app.name');
+
+// or
+
+Container::get(Config::class)->get('system.app.name');
 ```
