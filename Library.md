@@ -1,6 +1,6 @@
 ### Create library file
 
-Library file is stored in `app/libraries` folder.
+Library file is placed in `app/libraries` folder.
 Name of Library class is name of Library file, affix Library.
 
 Example: `app/libraries/User.php`
