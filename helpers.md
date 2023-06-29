@@ -1,3 +1,11 @@
+# _e(string $text)
+Escape string to deny XSS.
+```php
+_e('<script>alert("123")</script>'); // &lt;script&gt;alert(&quot;123&quot;)&lt;/script&gt;
+```
+# captchaSrc()
+Get src of captcha image;
+
 # config(string $path = null, $default = null)
 Example: `configs/autoload/system.php`
 ```php
@@ -6,7 +14,6 @@ return [
         'name' => 'K-MVC',
     ],
 ];
-
 ```
 Then you can get value in config file with:
 ```php
@@ -15,17 +22,32 @@ config('system.app.name'); // K-MVC
 
 If config key is not exists, this function will return `null`.
 
-# url($path = '', $absulute = true)
-Get url on application
-```php
-url('/home'); // http://example.com/home
-url('/home', false); // /home
+# display_error(array|string $error)
+Convert error array to string if needed.
+
+# pagination($url, &$page, $total, $perPage, $suffix = '')
+Generation pagination URLs
 ```
-# captchaSrc()
-Get src of captcha image;
+$total = 100;
+$perPage = 20;
+$page = request()->getVar('page', 1);
+
+echo pagination($url, &$page, $total, $perPage)
+```
+![image](https://github.com/buihanh2304/simple-php-mvc-framework/assets/46696647/3efcde92-7859-489a-a7e5-8848662ced69)
 
 # redirect($uri = '/')
 Redirect to new uri
 ```php
 redirect('/'); // redirect to home page
+```
+
+# request()
+Get `Request` instance
+
+# url($path = '', $absulute = true)
+Get url on application
+```php
+url('/home'); // http://example.com/home
+url('/home', false); // /home
 ```
