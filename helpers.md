@@ -1,4 +1,4 @@
-# config(string $path)
+# config(string $path = null, $default = null)
 Example: `configs/autoload/system.php`
 ```php
 return [
@@ -12,6 +12,8 @@ Then you can get value in config file with:
 ```php
 config('system.app.name'); // K-MVC
 ```
+
+If config key is not exists, this function will return `null`.
 
 # url($path = '', $absulute = true)
 Get url on application
