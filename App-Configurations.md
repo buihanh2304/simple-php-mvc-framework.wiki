@@ -2,24 +2,20 @@ Configurations of the application is placed in `configs/autoload/` folder.
 
 All configurations will be merged together in `Config` class.
 
-config1.php
+system.php
 ```php
 return [
-  'system' => [
-    'app' => [
-      'name' => 'K-MVC',
-    ],
+  'app' => [
+    'name' => 'K-MVC',
   ],
 ];
 ```
 
-config2.php
+posts.php
 ```php
 return [
-  'posts' => [
-    'comment' => [
-      'max_length' => 100,
-    ],
+  'comment' => [
+    'max_length' => 100,
   ],
 ];
 ```
