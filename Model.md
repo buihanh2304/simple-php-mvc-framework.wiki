@@ -1,6 +1,6 @@
 ### Create model file
 
-Model files is stored in `app/models` folder.
+Model files is placed in `app/models` folder.
 Name of model class is name of model file, affix `Model`
 
 Example: `app/models/User.php`
