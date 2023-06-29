@@ -2,10 +2,8 @@
 Example: `configs/autoload/system.php`
 ```php
 return [
-    'system' => [
-        'app' => [
-            'name' => 'K-MVC',
-        ],
+    'app' => [
+        'name' => 'K-MVC',
     ],
 ];
 
