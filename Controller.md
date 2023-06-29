@@ -4,7 +4,7 @@ Controller files is placed in `app/controllers` folder.
 
 Name of controller class is name of controller file, affix `Controller`.
 
-Example:
+Example route:
 ```php
 return [
     ['/', 'Home@index'], // Call to method index in HomeController
