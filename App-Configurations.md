@@ -46,5 +46,5 @@ config('system.app.name');
 
 // or
 
-Container::get(Config::class)->posts('comment.max_length');
+Container::get(Config::class)->system('app.name');
 ```
