@@ -7,9 +7,7 @@ Name of controller class is name of controller file, affix `Controller`.
 Example:
 ```php
 return [
-    'routes' => [
-        ['/', 'Home@index'], // Call to method index in HomeController
-    ]
+    ['/', 'Home@index'], // Call to method index in HomeController
 ];
 ```
 To handle route above, you must create a file named `Home.php` in `app/controllers` folder.
