@@ -1,5 +1,11 @@
 Welcome to the php-simple-mvc wiki!
 
+### Installation:
+
+```bash
+composer create-project buihanh2304/simple-php-mvc-framework
+```
+
 ### 1. [Configurations](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Configurations)
 
 ### 2. [Route](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Route)
