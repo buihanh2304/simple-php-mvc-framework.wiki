@@ -1,33 +1,31 @@
 ## Basic
-Manage routes on `configs/autoload/routes.php`
+Manage routes on `app/routes.php`
 
 ```php
-return [
-    ['/', 'Home@index'], // Call to method index in HomeController
-    ['home', function () { // Call to Closure
-        return 'test';
-    }],
-];
+/** @var Router */
+$router = Container::get(Router::class);
+
+$router->add('/', 'HomeController@index');
+
+// or
+
+$router->add('/', [HomeController::class, 'index']);
 ```
 
 ### Use parameter in route
 ```php
-return [
-    ['posts/{id}', function ($id) {
-        return $id;
-    }],
-];
+$router->add('posts/{id}', function ($id) {
+    return $id;
+});
 ```
 Example: access to `example.com/posts/10`, it will print `10` on screen.
 
 
 ### Validate route parameter
 ```php
-return [
-    ['posts/{postId:id}', function ($postId) { // Post ID will validate as ID
-        return $postId;
-    }],
-];
+$router->add('posts/{postId:id}', function ($postId) { // Post ID will validate as ID
+    return $postId;
+});
 ```
 
 Available rules:
@@ -38,28 +36,29 @@ Available rules:
 
 If the parameter name same as validation rule, you can leave the parameter name empty.
 ```php
-return [
-    ['posts/{:id}', function ($id) { // Post ID will validate as ID
-        return $id;
-    }],
-];
+$router->add('posts/{:id}', function ($id) { // Post ID will validate as ID
+    return $id;
+});
 ```
 
 You can add custom validate regex to route:
 ```php
-return [
-    ['posts/{id:[a-z]+}', function ($id) {
-        return $id;
-    }],
-];
+$router->add('posts/{id:[a-z]+}', function ($id) {
+    return $id;
+});
 ```
 ## Request method
-The third parameter in route config is allowed request method.
+The third parameter in route config is allowed request method. Default is `GET`
+
 As example bellow, only GET and POST method is allowed.
 ```php
-return [
-    ['/', 'Home@index', 'GET|POST'],
-];
+$router->add('/', 'Home@index', 'GET|POST');
+
+// or
+
+$router->add('/', 'Home@index', ['GET', 'POST']);
 ```
 
 All allowed request methods are POST, GET, DELETE, PUT, HEAD.
+
+If allowed method is `*`, all methods above will be allowed.
