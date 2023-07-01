@@ -31,6 +31,6 @@ class PostController extends Controller
 ```
 
 ### Return type
-When controller return a string, a default response will be returned.
+When controller return a string, a default response will be sent to client.
 
-When controller return a array, a json response will be returned.
+When controller return a array, a json response will be sent to client.
