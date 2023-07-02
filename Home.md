@@ -8,7 +8,7 @@ composer create-project buihanh2304/simple-php-mvc-framework
 
 ### 1. [Configurations](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Configurations)
 
-### 2. [Route](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Route)
+### 2. [Router](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Router)
 
 ### 3. [Controller](https://github.com/buihanh2304/simple-php-mvc-framework/wiki/Controller)
 
