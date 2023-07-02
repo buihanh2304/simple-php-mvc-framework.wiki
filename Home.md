@@ -1,4 +1,4 @@
-Welcome to the php-simple-mvc wiki!
+Welcome to the simple-php-mvc-framework wiki!
 
 ### Installation:
 
