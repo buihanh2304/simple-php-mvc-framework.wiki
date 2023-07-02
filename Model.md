@@ -19,3 +19,5 @@ $this->load->model('User');
 ```
 
 `$this->db` is a PDO instance, so you can use all PDO method here.
+
+PDO documents: https://www.php.net/manual/en/book.pdo.php
