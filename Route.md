@@ -52,11 +52,11 @@ The third parameter in route config is allowed request method. Default is `GET`
 
 As example bellow, only GET and POST method is allowed.
 ```php
-$router->add('/', 'Home@index', 'GET|POST');
+$router->add('/', 'HomeController@index', 'GET|POST');
 
 // or
 
-$router->add('/', 'Home@index', ['GET', 'POST']);
+$router->add('/', 'HomeController@index', ['GET', 'POST']);
 ```
 
 All allowed request methods are POST, GET, DELETE, PUT, HEAD.
