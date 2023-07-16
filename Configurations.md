@@ -9,7 +9,7 @@ server {
     listen 80;
 
     server_name test.com;
-    root /var/www/test;
+    root /var/www/test/public;
     index index.php index.html;
 
     location / {
